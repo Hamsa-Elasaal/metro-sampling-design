@@ -1,41 +1,36 @@
 # Sampling Design: Extended Metro Line for Cairo University Students
 
-How should a sample be designed for a study of a proposed metro line extension serving Cairo University students?
+Which students should be surveyed, and how, to study use of the extended metro line?
 
 ## The question
 
-How should a sample be designed for a study of a proposed metro line extension serving Cairo University students?
+How should a sample be designed to study use of the extended metro line among Cairo University students?
 
 ## The data
 
-A student population around the proposed extension. No dataset is included; the deliverable is the sampling design itself.
+The sample frame is the student body of Cairo University. The project produces a sampling plan rather than an analysis of a dataset, so no data file is included. The brief records the frame; it does not record the sample size or the selection method.
 
 ## The method
 
-Defined the sampling frame, calculated the sample size for the target margin of error, and chose the selection method with the estimation formulas.
+A sampling design, built in four steps: define the frame, choose the sample size, choose the selection method, and state the margins of error. The brief lists these steps; the values chosen for them are not recorded in it.
 
 ## Main finding
 
-An executable sampling plan with stated margins of error. Detailed numbers: TODO.
-
-## Tools used
-
-Not recorded in the source material.
+The project delivers an executable sampling plan with stated margins of error. The plan's own numbers, the sample size, the allocation and the margins of error, are not recorded in this repository: the brief here is a one-page summary and the detail sits in the course report.
 
 ## How to run / reproduce
 
-No runnable code is included — this is a written sampling design. `project-brief.pdf` summarises the frame, sample size logic and estimator.
+No code is included. The deliverable is a written design, not a script: the frame, the sample size, the selection method and the resulting margins of error.
 
 ## Contents
 
-- project-brief.pdf — a short visual summary of the project.
-- README.md — this file.
+- `README.md`: this file.
+- `project-brief.pdf`: a one-page summary of the project.
 
 ## Notes
 
-- No raw datasets, exam papers, lecture material, or third-party work are included in this repository.
-- Where a dataset is public, the source is named above so you can download it yourself.
-- Anything not verifiable from the project material is marked **TODO**.
+- No dataset is included, and none is needed: the project designs a sample rather than analysing one.
+- Every statement above comes from the one-page brief in this repository. Where the brief records no value, this README says so instead of filling it in.
 
 ---
 
