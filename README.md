@@ -16,7 +16,7 @@ A sampling design, built in four steps: define the frame, choose the sample size
 
 ## Main finding
 
-The project delivers an executable sampling plan with stated margins of error. The plan's own numbers, the sample size, the allocation and the margins of error, are not recorded in this repository: the brief here is a one-page summary and the detail sits in the course report.
+The project delivers an executable sampling plan with stated margins of error. The plan's own numbers, the sample size, the allocation and the margins of error, are not recorded in this repository: the brief here is a one-page summary and records none of them.
 
 ## How to run / reproduce
 
