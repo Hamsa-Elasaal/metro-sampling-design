@@ -1,6 +1,12 @@
+![Extended metro line for Cairo University students](metro-banner.png)
+
 # Sampling Design: Extended Metro Line for Cairo University Students
 
 Which students should be surveyed, and how, to study use of the extended metro line?
+
+## Why this project
+
+The team rides the metro to Cairo University every day, and the proposal for a new line to serve the campus came out of that daily commute. The question here started from it: whether a systematic sample of the student body is enough to support a study of how students travel and what an extended line would change for them.
 
 ## The question
 
@@ -30,6 +36,7 @@ No code is included; the design is a procedure. To repeat it: take the universit
 
 - `README.md`: this file.
 - `project-brief.pdf`: a one-page summary of the project.
+- `metro-banner.png`: the banner above.
 - `metro-sampling-report.pdf`: the full project report, 5 pages.
 
 ## Notes
