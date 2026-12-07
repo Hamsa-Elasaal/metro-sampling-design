@@ -16,7 +16,7 @@ Systematic sampling. The sampling fraction is f = 0.2, so the interval is k = 5:
 
 ## Main finding
 
-The design yields a sample of 41,571 students drawn systematically from a frame of about 207,855, with equal selection probability and no duplication: student IDs are unique, every ID belongs to an enrolled student, and each ID maps to one person. The one frame property it does not fully meet is coverage. Some students were absent during data collection, so the sample carries a risk of undercoverage, which a complementary sample or sample weights could correct. Systematic sampling is also expected to be more precise than simple random sampling as long as the order students arrive in has no periodic pattern; batch arrivals from class schedules are the risk to that. The report recommends stratified or multi-stage sampling for future work, to look at particular subgroups.
+The design yields a sample of 41,571 students drawn systematically from a frame of about 207,855, with equal selection probability and no duplication: student IDs are unique, every ID belongs to an enrolled student, and each ID maps to one person. The one frame property it does not fully meet is coverage. Some students were absent during data collection, so the sample carries a risk of undercoverage, which a complementary sample or sample weights could correct. Systematic sampling is also expected to be more precise than simple random sampling as long as the order students arrive in has no periodic pattern; batch arrivals from class schedules are the risk to that. The report recommends stratified or multi-stage sampling for future work, to look at particular subgroups. The full written report, with the frame description, the sample size calculation and that recommendation, is in this repository as `metro-sampling-report.pdf` (5 pages).
 
 ## Tools used
 
@@ -30,10 +30,11 @@ No code is included; the design is a procedure. To repeat it: take the universit
 
 - `README.md`: this file.
 - `project-brief.pdf`: a one-page summary of the project.
+- `metro-sampling-report.pdf`: the full project report, 5 pages.
 
 ## Notes
 
-- The figures quoted here are from the project report, which is not included in this repository.
+- Every figure quoted above comes from the full report, included in this repository as `metro-sampling-report.pdf`.
 - No student data is included: no student list, no IDs, no responses.
 - The coverage gap is the design's stated limitation, reported here as the report states it.
 
