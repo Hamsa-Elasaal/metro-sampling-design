@@ -39,7 +39,6 @@ No code is included; the design is a procedure. To repeat it: take the universit
 ## Contents
 
 - `README.md`: this file.
-- `project-brief.pdf`: a one-page summary of the project.
 - `metro-banner.jpg`: the banner above.
 - `metro-station.jpg`: a Cairo Metro photo.
 - `metro-sampling-report.pdf`: the full project report, 5 pages.
