@@ -1,4 +1,4 @@
-![Extended metro line for Cairo University students](metro-banner.png)
+![Extended metro line for Cairo University students](metro-banner.jpg)
 
 ![Cairo Metro](metro-station.jpg)
 
@@ -40,7 +40,7 @@ No code is included; the design is a procedure. To repeat it: take the universit
 
 - `README.md`: this file.
 - `project-brief.pdf`: a one-page summary of the project.
-- `metro-banner.png`: the banner above.
+- `metro-banner.jpg`: the banner above.
 - `metro-station.jpg`: a Cairo Metro photo.
 - `metro-sampling-report.pdf`: the full project report, 5 pages.
 
