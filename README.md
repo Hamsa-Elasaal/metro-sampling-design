@@ -1,5 +1,9 @@
 ![Extended metro line for Cairo University students](metro-banner.png)
 
+![Cairo Metro](metro-station.jpg)
+
+Cairo Metro.
+
 # Sampling Design: Extended Metro Line for Cairo University Students
 
 Which students should be surveyed, and how, to study use of the extended metro line?
@@ -37,6 +41,7 @@ No code is included; the design is a procedure. To repeat it: take the universit
 - `README.md`: this file.
 - `project-brief.pdf`: a one-page summary of the project.
 - `metro-banner.png`: the banner above.
+- `metro-station.jpg`: a Cairo Metro photo.
 - `metro-sampling-report.pdf`: the full project report, 5 pages.
 
 ## Notes
