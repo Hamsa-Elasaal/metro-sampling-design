@@ -8,19 +8,23 @@ How should a sample be designed to study use of the extended metro line among Ca
 
 ## The data
 
-The sample frame is the student body of Cairo University. The project produces a sampling plan rather than an analysis of a dataset, so no data file is included. The brief records the frame; it does not record the sample size or the selection method.
+The sampling frame is the list of Cairo University students, with each student's ID as the sampling unit. The population is about 207,855 students. No dataset is included: the deliverable is the sampling design itself.
 
 ## The method
 
-A sampling design, built in four steps: define the frame, choose the sample size, choose the selection method, and state the margins of error. The brief lists these steps; the values chosen for them are not recorded in it.
+Systematic sampling. The sampling fraction is f = 0.2, so the interval is k = 5: a random start at position 4, then every fifth student from there (the 4th, 9th, 14th and so on). The sample size follows from the population and the interval: 207,855 / 5 = 41,571 students. Everyone in the frame has the same chance of selection, so the sample is self-weighted, and the design needs only one random number to start. The students drawn were then asked whether they use the metro, which fed into the main survey.
 
 ## Main finding
 
-The project delivers an executable sampling plan with stated margins of error. The plan's own numbers, the sample size, the allocation and the margins of error, are not recorded in this repository: the brief here is a one-page summary and records none of them.
+The design yields a sample of 41,571 students drawn systematically from a frame of about 207,855, with equal selection probability and no duplication: student IDs are unique, every ID belongs to an enrolled student, and each ID maps to one person. The one frame property it does not fully meet is coverage. Some students were absent during data collection, so the sample carries a risk of undercoverage, which a complementary sample or sample weights could correct. Systematic sampling is also expected to be more precise than simple random sampling as long as the order students arrive in has no periodic pattern; batch arrivals from class schedules are the risk to that. The report recommends stratified or multi-stage sampling for future work, to look at particular subgroups.
+
+## Tools used
+
+The report does not name the software used for data entry.
 
 ## How to run / reproduce
 
-No code is included. The deliverable is a written design, not a script: the frame, the sample size, the selection method and the resulting margins of error.
+No code is included; the design is a procedure. To repeat it: take the university's student list, set the sampling fraction to 0.2 (interval k = 5), draw a random start between 1 and 5 (the report used 4), and take every fifth student from there.
 
 ## Contents
 
@@ -29,8 +33,9 @@ No code is included. The deliverable is a written design, not a script: the fram
 
 ## Notes
 
-- No dataset is included, and none is needed: the project designs a sample rather than analysing one.
-- Every statement above comes from the one-page brief in this repository. Where the brief records no value, this README says so instead of filling it in.
+- The figures quoted here are from the project report, which is not included in this repository.
+- No student data is included: no student list, no IDs, no responses.
+- The coverage gap is the design's stated limitation, reported here as the report states it.
 
 ---
 
